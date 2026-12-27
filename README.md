@@ -198,4 +198,15 @@ Example:
 
 ---
 
-**Developed as a Backend Development Project using Node.js, Express.js, and MySQL.**
+## 🔗 Submission Links
+
+All task solutions are available through the following links:
+
+### 1. GitHub Repository – Expiring Notes API
+[View Project on GitHub](https://github.com/abdoalrahman12/expiring_notes_api)
+
+### 2. LeetCode Challenge – Timeout Cancellation (2715)
+[View LeetCode Submission](https://leetcode.com/problems/timeout-cancellation/submissions/2226021507/)
+
+### 3. SQL Challenge – Customers & Orders (Ideone)
+[View SQL Solution on Ideone](https://ideone.com/4wBdIo)
